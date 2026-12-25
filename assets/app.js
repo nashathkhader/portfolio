@@ -104,8 +104,8 @@
       "</h3><p>" + esc(p.summary) + '</p></div><span class="toggle">+</span></summary>' +
       '<div class="case-body">' + visual(p) + '<div class="case-flow">' +
       block("Challenge", "<p>" + esc(p.challenge) + "</p>", "full") +
-      block("My contribution", list(p.actions)) +
       (p.tools ? block("Tools", "<p>" + esc(p.tools) + "</p>", "full") : "") +
+      block("My contribution", list(p.actions)) +
       block("Results", Array.isArray(p.results) ? list(p.results) : "<p>" + esc(p.results) + "</p>") +
       (p.credit ? block("Ownership and scope", "<p>" + esc(p.credit) + "</p>", "full") : "") +
       (p.status ? block("Status", "<p>" + esc(p.status) + "</p>", "full") : "") +
