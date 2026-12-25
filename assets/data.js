@@ -38,7 +38,7 @@ window.PORTFOLIO = {
     tools: {
       "Marketing & Analytics": ["GA4", "Contentsquare", "Power BI", "Looker Studio", "Salesforce", "AWIN"],
       "Ecommerce": ["Shopify", "Bloomreach", "Pimberly PIM", "OneStock", "Yext", "RioSEO"],
-      "Digital Innovation": ["Claude", "Claude Code", "Microsoft Copilot", "ChatGPT", "Ahrefs", "Screaming Frog"],
+      "Digital Innovation": ["Claude", "Claude Code", "Microsoft Copilot", "ChatGPT", "Ahrefs", "Promptwatch", "Screaming Frog"],
       "Project Coordination": ["Microsoft 365", "Monday.com"]
     },
     experience: [
@@ -422,35 +422,39 @@ window.PORTFOLIO = {
       summary: "Structured product-page content that helps customers and AI search understand products.",
       challenge: "Improve how customers discover and understand products by making product pages more informative, consistent and useful across traditional and AI-assisted search experiences.",
       actions: [
-        "Identified opportunities to improve product information.",
+        "Identified opportunities to improve product information on product pages.",
         "Collaborated with the SEO lead to develop structured PDP content.",
-        "Introduced product-specific FAQs, specifications and comparison information.",
-        "Used structured HTML and schema principles to improve content organisation.",
+        "Structured each page into a product overview, key features, technology breakdown, specifications, best-for use cases, a comparison with the closest alternative and product-specific FAQs.",
+        "Added Product schema markup (JSON-LD) and clean HTML so the content is easy for search and AI systems to read.",
         "Explored opportunities to reuse the approach across product categories."
       ],
       results: [
         "Developed a reusable PDP content approach.",
         "Improved the structure and consistency of product information.",
         "Established a foundation for wider testing and potential adoption."
-      ]
+      ],
+      links: [{ label: "View an example: Merrell Speed Strike 2 product content", url: "demos/merrell-speed-strike-2-pdp-content.html" }]
     },
 
     /* ---------- DIGITAL INNOVATION & GROWTH ---------- */
     {
       id: "ai-content-growth",
-      image: { src: "assets/img/ai-content-framework.svg", alt: "Diagram of the AI-enabled content framework: search intent, FAQ-first structure, data placement, structured HTML and embedded video", contain: true },
+      image: { src: "assets/img/ai-content-framework.svg", alt: "Diagram of the AI-enabled content framework: search intent, FAQ-first answers, expert signals, structured HTML, video and social, then monitor and refine", contain: true },
       pathway: "digital-innovation",
       featured: true,
       title: "AI-Enabled Content Strategy & Commercial Growth",
       tag: "Digital Innovation & Growth",
       summary: "A commercially focused content framework designed to improve organic and AI-search visibility, strengthen product discovery and create partner-funded marketing opportunities.",
       challenge: "Develop a scalable approach to producing high-quality, expert-led content that strengthens brand visibility, improves organic product discovery and creates commercial opportunities for partner brands.",
+      tools: "Ahrefs, Promptwatch",
       actions: [
-        "Designed the framework's content structure with the SEO lead, aimed at increasing visibility and traffic from AI search and LLM platforms.",
+        "Used Ahrefs and Promptwatch to find what people search for and ask, and built each article around those questions.",
+        "Designed the framework's content structure with the SEO lead, aimed at improving visibility in search and AI-generated answers.",
         "Built articles around FAQ sections that answer the questions customers and AI assistants ask.",
-        "Set where key data and answers sit on the page so AI systems can find and cite them.",
+        "Placed key facts and direct answers high on the page so they are easy to find, extract and cite.",
         "Defined a clean, structured HTML format for content.",
         "Embedded videos to support social channels and connect them back to the content.",
+        "Monitored whether articles appeared in Google AI Overviews and updated content using keyword research (Ahrefs) to improve coverage.",
         "Combined search intent, SEO and AI-search principles with brand storytelling and commercial priorities.",
         "Worked with partner brands to identify opportunities for relevant product features.",
         "Supported adoption across four retail brands and documented the approach as a reusable standard.",
@@ -467,21 +471,26 @@ window.PORTFOLIO = {
     },
     {
       id: "fit-intelligence",
+      mockup: "fit",
       pathway: "digital-innovation",
       featured: false,
-      title: "Fit Intelligence: Size Guidance Concept",
+      title: "Fit Intelligence: Size Guidance on the Product Page",
       tag: "Customer Experience",
-      summary: "A proposed size guide and fit framework to give customers clearer guidance at the point of purchase.",
-      challenge: "Size-related returns are a consistent and avoidable cost in outdoor ecommerce. Customers who cannot find clear size guidance at the point of purchase tend to guess.",
+      summary: "A proposed product-page feature to tackle size-related returns, bringing real sizing feedback, FAQs and shoe comparisons into one place.",
+      challenge: "Returns reporting showed that size and fit problems were one of the biggest drivers of returns. Customers who cannot find clear, trustworthy sizing guidance at the point of purchase tend to guess, and a wrong size costs money in returns and weakens confidence in the brand.",
       actions: [
-        "Identified the opportunity from customer behaviour insights.",
-        "Proposed a structured size guide and fit intelligence framework for product pages, covering size charts, fit comparisons and answers to common pre-purchase questions.",
-        "Designed the content to work for both customers and AI-assisted search."
+        "Used returns reporting to identify size and fit as a major and avoidable driver of returns.",
+        "Came up with Fit Intelligence: a feature on the product page that gathers everything a customer needs to choose a size in one place.",
+        "Specified what it shows: real customer review feedback on sizing (runs small, true to size or runs large), answers to the most-asked fit questions for that specific shoe, and comparisons with similar shoes.",
+        "Included practical guidance such as size conversion, width and fit notes, and how to check your size.",
+        "Designed the content in a structured format so it works for customers and can be read by AI-assisted search.",
+        "Built a concept mock-up to show how it would look on a product page, using illustrative data."
       ],
       results: [
-        "Concept developed and proposed to improve product guidance and content quality."
+        "Concept designed and mocked up for review.",
+        "Proposed as a way to reduce size-related returns and give customers more confidence at the point of purchase."
       ],
-      status: "The proposal is currently under internal review."
+      status: "The proposal is under internal review. The mock-up uses illustrative data and the feature has not been launched."
     },
     {
       id: "digiaudit",

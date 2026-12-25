@@ -68,6 +68,36 @@
           P.tools[g].map(function (t) { return '<span class="chip">' + esc(t) + "</span>"; }).join("") + "</div></div>";
       }).join("") + "</div></div></section>";
   }
+  function fitMockup() {
+    var img = "https://www.blacks.co.uk/cdn/shop/files/bl_814016_a.jpg?width=600";
+    var im = function (cls) { return '<img class="' + cls + '" src="' + img + '" alt="Merrell Speed Strike 2 Vented walking shoe in White Sage" loading="lazy" onerror="this.style.display=\'none\'">'; };
+    var rows = function (arr) { return arr.map(function (r) { return "<tr>" + r.map(function (c, i) { return (i === 0 && r.length === 2 ? "<th>" : "<td>") + c + (i === 0 && r.length === 2 ? "</th>" : "</td>"); }).join("") + "</tr>"; }).join(""); };
+    return '<div class="fit-mock" role="group" aria-label="Concept mock-up of Fit Intelligence on a product page, using illustrative data">' +
+      '<div class="fm-col"><div class="fm-tag">1. Product page: proposed feature</div><div class="fm-card">' +
+      im("fm-shoe") + '<h5>Merrell Speed Strike 2 Vented</h5><p class="fm-sub">White Sage</p>' +
+      '<p class="fm-label">Pick your UK size</p><div class="fm-sizes"><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span></div>' +
+      '<p class="fm-link">Size Guide</p>' +
+      '<div class="fm-feature"><strong>Fit Intelligence &rarr;</strong><span>Find your size. Understand the fit.</span></div>' +
+      '<div class="fm-bag">Add to bag</div></div></div>' +
+      '<div class="fm-col"><div class="fm-tag">2. After clicking: Fit Intelligence</div><div class="fm-card fm-panel">' +
+      '<div class="fm-head"><h4>Fit Intelligence</h4><span class="fm-badge">Illustrative demo data</span></div>' +
+      '<div class="fm-prod">' + im("fm-thumb") + '<div><strong>Merrell Speed Strike 2 Vented</strong><br><span class="fm-sub">White Sage, men\'s walking shoes</span></div></div>' +
+      '<p class="fm-note">Example content to demonstrate the feature, not verified sizing advice.</p>' +
+      '<div class="fm-two"><div><h6>Size conversion (example)</h6><table class="fm-table"><thead><tr><th>UK</th><th>EU</th><th>US</th><th>CM</th></tr></thead><tbody>' +
+      rows([["7", "41", "8", "26"], ["8", "42", "9", "27"], ["9", "43", "10", "28"], ["10", "44", "11", "29"]]) +
+      '</tbody></table><p class="fm-small">Sample values. Replace with the brand\'s verified chart.</p></div>' +
+      '<div><h6>Shoe fit notes (example)</h6><table class="fm-table fm-kv"><tbody>' +
+      rows([["Overall fit", "True to size"], ["Width", "Standard"], ["Toe box", "Regular room"], ["Between sizes?", "Check foot length and sock thickness"]]) +
+      '</tbody></table></div></div>' +
+      '<h6>Customer fit rating (example)</h6><div class="fm-scale"><div class="fm-scale-labels"><span>Runs small</span><span>True to size</span><span>Runs large</span></div><div class="fm-line"><i></i></div></div>' +
+      '<h6>Illustrative customer feedback</h6><div class="fm-split"><span>15% Sized up</span><span class="on">75% Usual size</span><span>10% Sized down</span></div>' +
+      '<p class="fm-small">Hypothetical feedback distribution, not actual customer results.</p>' +
+      '<h6>Common fit questions (example answers)</h6><table class="fm-table fm-kv"><tbody>' +
+      rows([["Is this shoe true to size?", "Example: most reviewers found their usual size comfortable."], ["Is it suitable for wide feet?", "Example: standard-width fit; wider feet may need a wide-fit alternative."], ["How do I check my size?", "Measure both feet from heel to longest toe, use the longer measurement and compare with the brand chart."]]) +
+      '</tbody></table><p class="fm-small">Planned sources: brand size charts, verified reviews and store feedback.</p>' +
+      '</div></div></div><p class="fm-cap">Concept mock-up. All sizing and feedback values are illustrative and require validation.</p>';
+  }
+
   function visual(p) {
     var out = "";
     if (p.images && p.images.length) {
@@ -81,6 +111,7 @@
     } else if (D.showImagePlaceholders && p.imageHint) {
       out += '<div class="case-visual placeholder">Image slot: ' + esc(p.imageHint) + "</div>";
     }
+    if (p.mockup === "fit") out += fitMockup();
     if (p.video) {
       if (p.video.embed) {
         out += '<div class="video embed" style="max-width:' + (p.video.width || 504) + 'px;height:' + (p.video.height || 542) + 'px"><iframe src="' + esc(p.video.embed) + '" title="' + esc(p.video.title || p.title) + '" loading="lazy" allowfullscreen></iframe></div>';
@@ -96,7 +127,7 @@
 
   function caseStudy(p, open) {
     var links = (p.links || []).map(function (l) {
-      return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + " &rarr;</a>";
+      return '<a href="' + esc(/^https?:/.test(l.url) ? l.url : path(l.url)) + '" target="_blank" rel="noopener">' + esc(l.label) + " &rarr;</a>";
     }).join("");
     return (
       '<details class="case" id="' + esc(p.id) + '"' + (open ? " open" : "") + ">" +
