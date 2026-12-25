@@ -43,7 +43,7 @@
     });
     $("#themeBtn").onclick = function () {
       var cur = document.documentElement.getAttribute("data-theme");
-      var dark = cur ? cur === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var dark = cur === "dark";
       var next = dark ? "light" : "dark";
       document.documentElement.setAttribute("data-theme", next);
       try { localStorage.setItem("theme", next); } catch (e) {}
