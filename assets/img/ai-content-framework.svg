@@ -1,43 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="AI-enabled content framework: search intent, FAQ-first structure, data placement, structured HTML and embedded video, leading to visibility in search and AI answers" font-family="Inter, Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="AI-enabled content framework: search intent, FAQ-first answers, expert signals, structured HTML, video and social, then monitor and refine, leading to visibility in search and AI answers" font-family="Inter, Segoe UI, Arial, sans-serif">
 <rect width="1600" height="900" fill="#fafaf7"/>
-<text x="800" y="120" text-anchor="middle" font-size="46" font-weight="700" fill="#16201a">AI-Enabled Content Framework</text>
-<text x="800" y="170" text-anchor="middle" font-size="26" fill="#5b675f">How each article is structured for customers, search and AI answers</text>
-<rect x="45" y="250" width="270" height="330" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
-<circle cx="95" cy="305" r="26" fill="#1f5c3f"/><text x="95" y="314" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">1</text>
-<text x="69" y="385" font-size="27" font-weight="700" fill="#16201a">Search intent</text>
-<text x="69" y="435" font-size="23" fill="#5b675f">Start with what the</text>
-<text x="69" y="471" font-size="23" fill="#5b675f">customer is trying</text>
-<text x="69" y="507" font-size="23" fill="#5b675f">to find</text>
-<path d="M321 415 h22 m-8 -9 l9 9 l-9 9" fill="none" stroke="#1f5c3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="355" y="250" width="270" height="330" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
-<circle cx="405" cy="305" r="26" fill="#1f5c3f"/><text x="405" y="314" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">2</text>
-<text x="379" y="385" font-size="27" font-weight="700" fill="#16201a">FAQ-first structure</text>
-<text x="379" y="435" font-size="23" fill="#5b675f">Answer the real</text>
-<text x="379" y="471" font-size="23" fill="#5b675f">questions people</text>
-<text x="379" y="507" font-size="23" fill="#5b675f">ask, directly</text>
-<path d="M631 415 h22 m-8 -9 l9 9 l-9 9" fill="none" stroke="#1f5c3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="665" y="250" width="270" height="330" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
-<circle cx="715" cy="305" r="26" fill="#1f5c3f"/><text x="715" y="314" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">3</text>
-<text x="689" y="385" font-size="27" font-weight="700" fill="#16201a">Data placement</text>
-<text x="689" y="435" font-size="23" fill="#5b675f">Key facts and answers</text>
-<text x="689" y="471" font-size="23" fill="#5b675f">placed where AI</text>
-<text x="689" y="507" font-size="23" fill="#5b675f">can find and cite them</text>
-<path d="M941 415 h22 m-8 -9 l9 9 l-9 9" fill="none" stroke="#1f5c3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="975" y="250" width="270" height="330" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
-<circle cx="1025" cy="305" r="26" fill="#1f5c3f"/><text x="1025" y="314" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">4</text>
-<text x="999" y="385" font-size="27" font-weight="700" fill="#16201a">Structured HTML</text>
-<text x="999" y="435" font-size="23" fill="#5b675f">Clean headings,</text>
-<text x="999" y="471" font-size="23" fill="#5b675f">tables and markup</text>
-<text x="999" y="507" font-size="23" fill="#5b675f">AI can read</text>
-<path d="M1251 415 h22 m-8 -9 l9 9 l-9 9" fill="none" stroke="#1f5c3f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="1285" y="250" width="270" height="330" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
-<circle cx="1335" cy="305" r="26" fill="#1f5c3f"/><text x="1335" y="314" text-anchor="middle" font-size="26" font-weight="700" fill="#ffffff">5</text>
-<text x="1309" y="385" font-size="27" font-weight="700" fill="#16201a">Embedded video</text>
-<text x="1309" y="435" font-size="23" fill="#5b675f">Supports social and</text>
-<text x="1309" y="471" font-size="23" fill="#5b675f">links channels</text>
-<text x="1309" y="507" font-size="23" fill="#5b675f">back to the content</text>
-<rect x="45" y="640" width="1510" height="170" rx="18" fill="#e6f0ea"/>
-<text x="80" y="700" font-size="30" font-weight="700" fill="#1f5c3f">Goal</text>
-<text x="80" y="745" font-size="26" fill="#16201a">Be found and cited in search and AI answers, and turn that visibility into product discovery.</text>
-<text x="80" y="780" font-size="22" fill="#5b675f">Human editorial review before publishing: accuracy, brand tone, relevance and structure.</text>
+<text x="800" y="115" text-anchor="middle" font-size="46" font-weight="700" fill="#16201a">AI-Enabled Content Framework</text>
+<text x="800" y="165" text-anchor="middle" font-size="26" fill="#5b675f">How each article is built for customers, search and AI-generated answers</text>
+<rect x="45" y="240" width="225" height="370" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
+<circle cx="91" cy="292" r="25" fill="#1f5c3f"/><text x="91" y="301" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">1</text>
+<text x="65" y="370" font-size="24" font-weight="700" fill="#16201a">Search intent</text>
+<text x="65" y="416" font-size="20" fill="#5b675f">Find what people</text>
+<text x="65" y="452" font-size="20" fill="#5b675f">search and ask</text>
+<text x="65" y="488" font-size="20" fill="#5b675f">using Ahrefs and</text>
+<text x="65" y="524" font-size="20" fill="#5b675f">Promptwatch</text>
+<path d="M275 425 h18 m-7 -8 l8 8 l-8 8" fill="none" stroke="#1f5c3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="302" y="240" width="225" height="370" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
+<circle cx="348" cy="292" r="25" fill="#1f5c3f"/><text x="348" y="301" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">2</text>
+<text x="322" y="370" font-size="24" font-weight="700" fill="#16201a">FAQ-first answers</text>
+<text x="322" y="416" font-size="20" fill="#5b675f">Answer real</text>
+<text x="322" y="452" font-size="20" fill="#5b675f">questions directly,</text>
+<text x="322" y="488" font-size="20" fill="#5b675f">key facts placed</text>
+<text x="322" y="524" font-size="20" fill="#5b675f">up front</text>
+<path d="M532 425 h18 m-7 -8 l8 8 l-8 8" fill="none" stroke="#1f5c3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="559" y="240" width="225" height="370" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
+<circle cx="605" cy="292" r="25" fill="#1f5c3f"/><text x="605" y="301" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">3</text>
+<text x="579" y="370" font-size="24" font-weight="700" fill="#16201a">Expert signals</text>
+<text x="579" y="416" font-size="20" fill="#5b675f">Specific, expert</text>
+<text x="579" y="452" font-size="20" fill="#5b675f">content with clear</text>
+<text x="579" y="488" font-size="20" fill="#5b675f">brand voice and</text>
+<text x="579" y="524" font-size="20" fill="#5b675f">trust signals</text>
+<path d="M789 425 h18 m-7 -8 l8 8 l-8 8" fill="none" stroke="#1f5c3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="816" y="240" width="225" height="370" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
+<circle cx="862" cy="292" r="25" fill="#1f5c3f"/><text x="862" y="301" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">4</text>
+<text x="836" y="370" font-size="24" font-weight="700" fill="#16201a">Structured HTML</text>
+<text x="836" y="416" font-size="20" fill="#5b675f">Clean headings,</text>
+<text x="836" y="452" font-size="20" fill="#5b675f">tables and markup</text>
+<text x="836" y="488" font-size="20" fill="#5b675f">AI systems can</text>
+<text x="836" y="524" font-size="20" fill="#5b675f">read and parse</text>
+<path d="M1046 425 h18 m-7 -8 l8 8 l-8 8" fill="none" stroke="#1f5c3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1073" y="240" width="225" height="370" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
+<circle cx="1119" cy="292" r="25" fill="#1f5c3f"/><text x="1119" y="301" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">5</text>
+<text x="1093" y="370" font-size="24" font-weight="700" fill="#16201a">Video and social</text>
+<text x="1093" y="416" font-size="20" fill="#5b675f">Embedded video and</text>
+<text x="1093" y="452" font-size="20" fill="#5b675f">social content link</text>
+<text x="1093" y="488" font-size="20" fill="#5b675f">back to the</text>
+<text x="1093" y="524" font-size="20" fill="#5b675f">article</text>
+<path d="M1303 425 h18 m-7 -8 l8 8 l-8 8" fill="none" stroke="#1f5c3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1330" y="240" width="225" height="370" rx="18" fill="#ffffff" stroke="#e4e6df" stroke-width="2"/>
+<circle cx="1376" cy="292" r="25" fill="#1f5c3f"/><text x="1376" y="301" text-anchor="middle" font-size="25" font-weight="700" fill="#ffffff">6</text>
+<text x="1350" y="370" font-size="24" font-weight="700" fill="#16201a">Monitor, refine</text>
+<text x="1350" y="416" font-size="20" fill="#5b675f">Track AI Overview</text>
+<text x="1350" y="452" font-size="20" fill="#5b675f">citations, then</text>
+<text x="1350" y="488" font-size="20" fill="#5b675f">update articles</text>
+<text x="1350" y="524" font-size="20" fill="#5b675f">to improve</text>
+<rect x="45" y="650" width="1510" height="170" rx="18" fill="#e6f0ea"/>
+<text x="80" y="708" font-size="30" font-weight="700" fill="#1f5c3f">Goal</text>
+<text x="80" y="753" font-size="26" fill="#16201a">Be found and cited in search and AI answers, and turn that visibility into product discovery.</text>
+<text x="80" y="790" font-size="22" fill="#5b675f">Human editorial review before publishing: accuracy, brand tone, relevance and structure.</text>
 </svg>
