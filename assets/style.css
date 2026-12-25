@@ -13,14 +13,14 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #101512; --surface: #171e19; --text: #eef2ee; --muted: #9aa89f;
-    --line: #26302a; --accent: #6fcf9b; --accent-ink: #0c1a12; --accent-soft: #1b2a21;
+    --bg: #131715; --surface: #1b211d; --text: #e9ede8; --muted: #a2aca5;
+    --line: #2b342e; --accent: #8cc5a1; --accent-ink: #0f1a13; --accent-soft: #212d25;
     --shadow: none;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #101512; --surface: #171e19; --text: #eef2ee; --muted: #9aa89f;
-  --line: #26302a; --accent: #6fcf9b; --accent-ink: #0c1a12; --accent-soft: #1b2a21;
+  --bg: #131715; --surface: #1b211d; --text: #e9ede8; --muted: #a2aca5;
+  --line: #2b342e; --accent: #8cc5a1; --accent-ink: #0f1a13; --accent-soft: #212d25;
   --shadow: none;
 }
 
@@ -243,4 +243,14 @@ section { padding: clamp(44px, 7vw, 76px) 0; }
 @media (prefers-reduced-motion: reduce) {
   .contours path { stroke-dasharray: none; stroke-dashoffset: 0; }
   #featured-list.swap { animation: none !important; }
+}
+
+/* ---------- Nav: keep every item on one line, switch to the menu earlier ---------- */
+.brand, .nav ul a, .nav ul li { white-space: nowrap; }
+.nav ul { gap: 20px; }
+@media (max-width: 1140px) {
+  .menu-btn { display: inline-block; }
+  .nav ul { display: none; position: absolute; top: 62px; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: 8px 20px 16px; }
+  .nav ul.open { display: flex; }
+  .nav ul li { width: 100%; padding: 10px 0; }
 }
