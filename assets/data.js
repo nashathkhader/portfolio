@@ -83,7 +83,7 @@ window.PORTFOLIO = {
       { title: "MSc Marketing and Brand Management (High Commendation)", org: "Nottingham Trent University", period: "2023 \u2013 2024" },
       { title: "CIM Level 4 Professional Marketing (Distinction)", org: "Chartered Institute of Marketing", period: "2024" },
       { title: "Bachelor's degree specialising in Marketing", org: "Symbiosis College of Arts and Commerce", period: "2021" },
-      { title: "Certifications", org: "Google (Fundamentals of Digital Marketing), LinkedIn Learning (Managing Brand Reputation), Project Management Institute (Create a Brand Strategy, Agile Rebranding)", period: "" }
+      { title: "Certifications", org: "IBM SkillsBuild (AI in Marketing), Google (Fundamentals of Digital Marketing), LinkedIn Learning (Managing Brand Reputation), Project Management Institute (Create a Brand Strategy, Agile Rebranding)", period: "" }
     ]
   },
 
@@ -92,6 +92,16 @@ window.PORTFOLIO = {
     { value: "15+", label: "Partner brand relationships coordinated" }, // conservative figure, raise to 20+ only if verified
     { value: "4", label: "Retail brands supported across ecommerce and digital transformation" },
     { value: "38+", label: "Articles appearing in Google AI Overviews" }
+  ],
+
+  certificates: [
+    {
+      title: "AI in Marketing: Practical AI Skills for Marketing Professionals",
+      issuer: "IBM SkillsBuild",
+      date: "December 2026",
+      image: "assets/img/ibm-ai-in-marketing-certificate.jpg",
+      alt: "IBM SkillsBuild completion certificate for AI in Marketing: Practical AI Skills for Marketing Professionals, completed 27 December 2026"
+    }
   ],
 
   /* Role lens: reorders featured case studies and changes only the supporting sentence under the headline. Nothing is hidden. */

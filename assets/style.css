@@ -289,3 +289,12 @@ section { padding: clamp(24px, 4vw, 40px) 0; }
 .case-body .fm-card h4 { font-size: 1.2rem; text-transform: none; letter-spacing: -.01em; color: var(--text); margin: 0; }
 .case-body .fm-card h5 { color: var(--text); text-transform: none; letter-spacing: 0; font-size: 1rem; }
 .case-body .fm-card h6 { color: var(--text); margin: 14px 0 6px; font-size: .72rem; letter-spacing: .06em; }
+
+/* Certificates */
+.certs { display: grid; gap: 14px; max-width: 420px; }
+.certs figure { margin: 0; }
+.certs a { display: block; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+.certs img { display: block; width: 100%; height: auto; transition: transform .3s ease; }
+.certs a:hover img { transform: scale(1.02); }
+.certs figcaption { font-size: .85rem; color: var(--muted); margin-top: 8px; }
+.certs figcaption strong { color: var(--text); }

@@ -195,6 +195,15 @@
       '<h2>Professional experience</h2></div><div class="timeline">' + exp + "</div></div></section>";
   }
 
+  function certs() {
+    if (!D.certificates || !D.certificates.length) return "";
+    return '<h3 style="margin-top:28px">Certificates</h3><div class="certs">' + D.certificates.map(function (c) {
+      var src = path(c.image);
+      return '<figure><a href="' + src + '" target="_blank" rel="noopener"><img src="' + src + '" alt="' + esc(c.alt || c.title) + '" loading="lazy"></a>' +
+        "<figcaption><strong>" + esc(c.title) + "</strong><br>" + esc(join([c.issuer, c.date])) + "</figcaption></figure>";
+    }).join("") + "</div>";
+  }
+
   function about() {
     var skills = Object.keys(P.skills).map(function (g) {
       return '<div class="skill-group"><h4>' + esc(g) + '</h4><div class="chips">' +
@@ -207,7 +216,7 @@
       '<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">About</div>' +
       "<h2>Brand, Ecommerce &amp; Digital Growth</h2></div>" +
       '<div class="about-grid"><div>' + P.about.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") +
-      '<h3 style="margin-top:28px">Qualifications</h3><div class="timeline">' + edu + "</div></div>" +
+      '<h3 style="margin-top:28px">Qualifications</h3><div class="timeline">' + edu + "</div>" + certs() + "</div>" +
       '<div class="card"><h3>Skills</h3>' + skills + "</div></div></div></section>"
     );
   }
