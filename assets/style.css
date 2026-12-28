@@ -298,3 +298,9 @@ section { padding: clamp(24px, 4vw, 40px) 0; }
 .certs a:hover img { transform: scale(1.02); }
 .certs figcaption { font-size: .85rem; color: var(--muted); margin-top: 8px; }
 .certs figcaption strong { color: var(--text); }
+
+/* Certificates: compact grid of thumbnails */
+.certs { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); max-width: none; gap: 12px; }
+.certs a { background: #fff; }
+.certs img { aspect-ratio: 4 / 3; object-fit: cover; object-position: top center; }
+.certs figcaption { font-size: .78rem; line-height: 1.35; }

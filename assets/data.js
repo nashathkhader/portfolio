@@ -101,6 +101,20 @@ window.PORTFOLIO = {
       date: "December 2026",
       image: "assets/img/ibm-ai-in-marketing-certificate.jpg",
       alt: "IBM SkillsBuild completion certificate for AI in Marketing: Practical AI Skills for Marketing Professionals, completed 27 December 2026"
+    },
+    {
+      title: "CIM Level 4 Award in Marketing in Action (VRQ)",
+      issuer: "Chartered Institute of Marketing",
+      date: "August 2024",
+      image: "assets/img/cim-level-4-marketing-in-action.jpg",
+      alt: "Chartered Institute of Marketing Level 4 Award in Marketing in Action (VRQ) certificate awarded to Nashath Bin Abdul Khader, August 2024"
+    },
+    {
+      title: "The Fundamentals of Digital Marketing",
+      issuer: "Google Digital Unlocked",
+      date: "July 2021",
+      image: "assets/img/google-fundamentals-digital-marketing.jpg",
+      alt: "Google Digital Unlocked certificate of achievement for The Fundamentals of Digital Marketing, awarded to Nashath Bin Abdul Khader, July 2021"
     }
   ],
 
