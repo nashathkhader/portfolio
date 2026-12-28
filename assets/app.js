@@ -195,13 +195,16 @@
       '<h2>Professional experience</h2></div><div class="timeline">' + exp + "</div></div></section>";
   }
 
-  function certs() {
+  function certsBlock() {
     if (!D.certificates || !D.certificates.length) return "";
     return '<h3 style="margin-top:28px">Certificates</h3><div class="certs">' + D.certificates.map(function (c) {
       var src = path(c.image);
-      return '<figure><a href="' + src + '" target="_blank" rel="noopener"><img src="' + src + '" alt="' + esc(c.alt || c.title) + '" loading="lazy"></a>' +
+      return '<figure><a href="' + src + '" data-alt="' + esc(c.alt || c.title) + '" aria-label="View certificate: ' + esc(c.title) + '"><img src="' + src + '" alt="' + esc(c.alt || c.title) + '" loading="lazy"></a>' +
         "<figcaption><strong>" + esc(c.title) + "</strong><br>" + esc(join([c.issuer, c.date])) + "</figcaption></figure>";
     }).join("") + "</div>";
+  }
+  function lightboxHtml() {
+    return '<dialog id="lightbox" aria-label="Certificate viewer"><button type="button" class="lb-close" aria-label="Close">&times;</button><img alt=""></dialog>';
   }
 
   function about() {
@@ -216,7 +219,7 @@
       '<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">About</div>' +
       "<h2>Brand, Ecommerce &amp; Digital Growth</h2></div>" +
       '<div class="about-grid"><div>' + P.about.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") +
-      '<h3 style="margin-top:28px">Qualifications</h3><div class="timeline">' + edu + "</div>" + certs() + "</div>" +
+      '<h3 style="margin-top:28px">Qualifications</h3><div class="timeline">' + edu + "</div>" + certsBlock() + "</div>" +
       '<div class="card"><h3>Skills</h3>' + skills + "</div></div></div></section>"
     );
   }
@@ -291,7 +294,19 @@
       '<div class="section-head" style="margin-top:48px"><h3>Supporting evidence: published articles</h3>' +
       '<p class="muted">Selected examples across GO Outdoors and Blacks.</p></div>' +
       writingList(D.writing) + "</div></section>" +
-      experience() + about() + tools() + contactBlock();
+      experience() + about() + tools() + contactBlock() + lightboxHtml();
+    var lb = document.getElementById("lightbox");
+    if (lb && lb.showModal) {
+      var lbImg = lb.querySelector("img");
+      Array.prototype.forEach.call(document.querySelectorAll(".certs a"), function (a) {
+        a.addEventListener("click", function (e) {
+          e.preventDefault();
+          lbImg.src = a.getAttribute("href"); lbImg.alt = a.getAttribute("data-alt") || "";
+          lb.showModal();
+        });
+      });
+      lb.addEventListener("click", function (e) { if (e.target === lb || e.target.className === "lb-close") lb.close(); });
+    }
     Array.prototype.forEach.call(document.querySelectorAll('input[name="lens"]'), function (r) {
       r.addEventListener("change", function () { applyLens(r.value, true); });
     });

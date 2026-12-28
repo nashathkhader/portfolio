@@ -290,17 +290,16 @@ section { padding: clamp(24px, 4vw, 40px) 0; }
 .case-body .fm-card h5 { color: var(--text); text-transform: none; letter-spacing: 0; font-size: 1rem; }
 .case-body .fm-card h6 { color: var(--text); margin: 14px 0 6px; font-size: .72rem; letter-spacing: .06em; }
 
-/* Certificates */
-.certs { display: grid; gap: 14px; max-width: 420px; }
+/* ---------- Certificates (thumbnails under Qualifications) ---------- */
+.certs { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
 .certs figure { margin: 0; }
-.certs a { display: block; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
-.certs img { display: block; width: 100%; height: auto; transition: transform .3s ease; }
-.certs a:hover img { transform: scale(1.02); }
-.certs figcaption { font-size: .85rem; color: var(--muted); margin-top: 8px; }
+.certs a { display: block; background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); cursor: zoom-in; }
+.certs a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.certs img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top center; transition: transform .3s ease; }
+.certs a:hover img { transform: scale(1.03); }
+.certs figcaption { font-size: .78rem; line-height: 1.35; color: var(--muted); margin-top: 8px; }
 .certs figcaption strong { color: var(--text); }
-
-/* Certificates: compact grid of thumbnails */
-.certs { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); max-width: none; gap: 12px; }
-.certs a { background: #fff; }
-.certs img { aspect-ratio: 4 / 3; object-fit: cover; object-position: top center; }
-.certs figcaption { font-size: .78rem; line-height: 1.35; }
+#lightbox { border: 0; padding: 0; background: transparent; max-width: 94vw; max-height: 94vh; overflow: visible; }
+#lightbox::backdrop { background: rgba(10, 14, 12, .82); }
+#lightbox img { display: block; max-width: 94vw; max-height: 90vh; width: auto; height: auto; background: #fff; border-radius: 8px; }
+.lb-close { position: absolute; top: -14px; right: -14px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: #fff; color: #111; font-size: 24px; line-height: 1; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,.4); }
